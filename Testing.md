@@ -10,8 +10,10 @@ General instructions:
 
 All four of the following testnet accounts share the same key: 
 
+```
 Private key: 5JA44kUjURbkwMMR5RMaNQrvayJ6jfvztocEEhfsDj1ECi4JL5m
 Public key: EOS5ePx2Up6jaFcgDNTbm84cGQjZ7yP12rUwsEiqaqwMxZN61124p
+```
 
 Testnet DAO Member Accounts:
 
